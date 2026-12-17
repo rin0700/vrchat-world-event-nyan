@@ -134,11 +134,11 @@
       "species": "サイベリアン/メイン：白, サブ：水色, アクセント：紺色",
       "personality": "おとなしい/賢い/何も考えていないようで実は考えすぎている",
       "introduction": "テストです",
-      "likes": "",
+      "likes": "睡眠",
       "wishes": "",
       "message": "",
       "imageSlot": 9,
-      "revision": "823f7a0f205a176e6b2d6f3c399b7c1bc81acf57ab63c917f9b0cb2e58204779"
+      "revision": "81026afa0039a935f51e5e9d15f19df6a8bd2486109cb2a4fb5a1c8408bb791e"
     },
     {
       "displayName": "御神楽 偲依",
