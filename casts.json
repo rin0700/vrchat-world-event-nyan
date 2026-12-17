@@ -1,0 +1,6 @@
+{
+  "casts": [
+    { "displayName": "YOUR_VRCHAT_DISPLAY_NAME", "name": "にゃん", "imageSlot": 0, "staff": true, "onDuty": true, "introduction": "猫のようにのんびり、あなたのお話を聞くのが好きです。", "personality": "人懐っこい・マイペース", "species": "ねこ", "likes": "猫、ゲーム、甘いもの", "wishes": "気軽に話しかけてね", "message": "今日もお待ちしています！" },
+    { "displayName": "CAST_DISPLAY_NAME_2", "name": "こはく", "imageSlot": 1, "staff": false, "onDuty": false, "introduction": "音楽とおしゃべりが好きなきつねです。", "personality": "明るい・好奇心旺盛", "species": "きつね", "likes": "音楽", "wishes": "おすすめの曲を教えてね", "message": "次回の出勤をお楽しみに" }
+  ]
+}
