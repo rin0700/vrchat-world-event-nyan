@@ -133,12 +133,12 @@
       "name": "すい",
       "species": "サイベリアン/メイン：白, サブ：水色, アクセント：紺色",
       "personality": "おとなしい/賢い/何も考えていないようで実は考えすぎている",
-      "introduction": "テストです",
+      "introduction": "はろー",
       "likes": "睡眠",
       "wishes": "なでなで",
       "message": "つかれた",
       "imageSlot": 9,
-      "revision": "1e1fa2876407a8d6acc9c56eb70ccbdda17f99638d5b52f6c1dd87132f904b44"
+      "revision": "24711b64e0284f0f130ebc8696fa06f046978a222aedce2511e0b5b71eca3f4a"
     },
     {
       "displayName": "御神楽 偲依",
