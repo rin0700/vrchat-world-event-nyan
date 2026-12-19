@@ -7,12 +7,9 @@
       "name": "ユラ",
       "species": "メインイーン/白",
       "personality": "爽やかと思わせて元気なお兄さん系/気まぐれ/距離感近め/少し面倒くさがり",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 0,
-      "revision": "729c6c97fffe608fa3e4bfe6a83f599ccf87a67087de68b1653c63f572f65779"
+      "revision": "3d874fab9c91a51b45333559c631a708a47e3268fdadcf04eae729e33a36b5fc"
     },
     {
       "displayName": "ReF",
@@ -21,12 +18,9 @@
       "name": "ノア",
       "species": "ソマリ（白）",
       "personality": "小悪魔的メスお兄さん/包容力の塊/たまに自ら甘えに行く/寂しがり屋",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 1,
-      "revision": "c8709504b992ac8dfd73c878011da94e35755382503191fd8eb65f048cbd2bb7"
+      "revision": "13aa9fa545d4bc9d1d4e2388e9af40333d2e3b04045c79a7b6018c36208d28b8"
     },
     {
       "displayName": "Uta0w0",
@@ -35,12 +29,9 @@
       "name": "ノエル",
       "species": "ノルウェージャンフォレスト(クリーム)",
       "personality": "マイペースで気だるげ/気が向いたら自分から甘える/ごろごろするのが好き",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 2,
-      "revision": "a51a38a895a5af2195aa917ee301de342ea770295fdcb346b923228d5bf8a3f9"
+      "revision": "af26ce72971934758d0c5007de080232ceeaca417566b8554b1944dbdf83ee47"
     },
     {
       "displayName": "ao_0262",
@@ -49,12 +40,9 @@
       "name": "虎哲（こてつ）",
       "species": "スコティッシュ（立ち耳/茶トラ）",
       "personality": "自分が甘えたいと思った時は甘えるが乗り気じゃない時は甘えない/よく怒る",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 3,
-      "revision": "7aace6a6e57a3a92704a774c26d273dd0e6615da0152d5c9110f866df043eb3b"
+      "revision": "48aea92777997bfaaf3a0fc454abea60a2c440ead2bf5e3ddbf06732172a8625"
     },
     {
       "displayName": "はなちゃんだよ",
@@ -63,12 +51,9 @@
       "name": "ハナ",
       "species": "ロシアンブルー",
       "personality": "クールで人見知り",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 4,
-      "revision": "2c3be76eb082b958c7ea4fc85c25cf39f8b5b53e93c275b1a32f49bb0b06a2b4"
+      "revision": "5114665c66b14770362a480f9de2e4e882e65cb0a74484e263fd0814b5aec51a"
     },
     {
       "displayName": "HΛINE",
@@ -77,12 +62,9 @@
       "name": "アッシュ",
       "species": "マンチカン（ブルータビー）",
       "personality": "いたずら好きで自由気まま。稀に気が向くと甘えん坊になる。",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 5,
-      "revision": "f886dc96c0561a79c7ba1f5f43defef67a5e499ef55b20be2b60483923209a21"
+      "revision": "eea69a8d295bc4f622f9a411a248c47eac06209e3a605c446ea77bbec2b4a3e4"
     },
     {
       "displayName": "春風桜華",
@@ -91,12 +73,9 @@
       "name": "",
       "species": "",
       "personality": "",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 6,
-      "revision": "b00b6d6b0c9d2e7e45b2804757b782509abfbd6b343cf2ad3840295e1cc0340f"
+      "revision": "9a016b58a135b80788205d4d0714e41a6e8a8dc2c74f5823eecca28ca0410b04"
     },
     {
       "displayName": "AMA901",
@@ -105,12 +84,9 @@
       "name": "ロック",
       "species": "シャム(ライラックポイント)",
       "personality": "マイペース/眠たげ/気まぐれ",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 7,
-      "revision": "473f0a9c6cf3181bf520350bac6d6b35b016bc0a3ce5328e4c7b0c082b294014"
+      "revision": "333b03819580d9b721668adf9ec4eed42387d4ee9894a309829e417ad2afb430"
     },
     {
       "displayName": "椿原悠里",
@@ -119,12 +95,9 @@
       "name": "牡丹",
       "species": "トーティ(錆び柄)/ラガマフィン",
       "personality": "音に敏感、クールぶりつつ甘えん坊",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 8,
-      "revision": "84a62e769239d38650226ff0710e3b08ab52db58d9bae6c570745125fe54c8bc"
+      "revision": "1fdc9ee6c3af00421a78e3636d13719187e7cf719736052daf4e44b032916b8d"
     },
     {
       "displayName": "ʀɪɴ_",
@@ -133,12 +106,9 @@
       "name": "すい",
       "species": "サイベリアン (白)",
       "personality": "おとなしい/賢い/何も考えていないようで実は考えすぎている",
-      "introduction": "はろー",
       "likes": "睡眠",
-      "wishes": "なでなで",
-      "message": "つかれる",
       "imageSlot": 9,
-      "revision": "74347883ab61122a1989333bf59cfb8e3724f37d02426f82d852ff963ee1ed2b",
+      "revision": "06c763dc1a87fb1ba6f4fe8addad015b5da2f54181ecf75b6344cd2fbd77c663",
       "imageDxt1": {
         "format": "DXT1",
         "width": 1024,
@@ -154,12 +124,9 @@
       "name": "朔夜(さくや)",
       "species": "バーミーズ",
       "personality": "甘えん坊で寂しがり屋、おしゃべり好き、人懐っこい",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 10,
-      "revision": "448e4bb7c2dbe483f71cda0e7134095bbf05021ecf4593b9a0578858efb024c8"
+      "revision": "c7ffdb282e37b12686bba0ed24574900c4266966008212be4db407f0b2e307d0"
     },
     {
       "displayName": "setu〆",
@@ -168,12 +135,9 @@
       "name": "すや",
       "species": "スコティッシュフォールド（たれ耳/白）",
       "personality": "のんびりだけど気分屋なマイペース、撫でられるのは嫌いじゃない寂しがり屋な面も",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 11,
-      "revision": "68bae3de3c05572794ca537290428729ac84d2a82cf2a1f2d23cd01010651447"
+      "revision": "ea43b6433ebdb5eb66a4596aa91992d05a442af6a2462c24455cfee24169e68a"
     },
     {
       "displayName": "kanagin",
@@ -182,12 +146,9 @@
       "name": "ルカ",
       "species": "ブリティッシュショートヘア(ブルー)",
       "personality": "のんびりマイペース、遊ぶことは好き",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 12,
-      "revision": "7e15dfc5b2f3f36b356795faebf0a766ca83c242ff8504e0ae05db22a2cb5e40"
+      "revision": "358ddfda20b0784ec5ad9012cdbfe4bfb8c64a1eadeb1cfa8d5c7da0d2a54538"
     },
     {
       "displayName": "opeeee",
@@ -196,12 +157,9 @@
       "name": "オレオ",
       "species": "ボンベイ(黒)",
       "personality": "好奇心旺盛で大食い、遊ぶのが大好き",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 13,
-      "revision": "5683cc0860dac7f6ce46a859bfd6f186cd4534d0d5a608a2010ff351d50e7305"
+      "revision": "8917021b6bd57e89b03d4809cdfdce816064299314517674e0e9417b77c98bda"
     },
     {
       "displayName": "わかmee",
@@ -210,12 +168,9 @@
       "name": "",
       "species": "",
       "personality": "",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 14,
-      "revision": "2006aeb5a08b6e17a640c1c183d760580ef3e96b594589c75cba12f87ae18a2d"
+      "revision": "42e2a8ea7d3372f41ad21be041fc28362dfe19959ee92f3990ae212beb79e342"
     },
     {
       "displayName": "Luna127S",
@@ -224,12 +179,9 @@
       "name": "",
       "species": "",
       "personality": "",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 15,
-      "revision": "a12e11957bfcb4334f1c1e681ba6bb0de001379ee77520d9714bacb194411023"
+      "revision": "5cdfb298de09802fd32d502a5bac48d4c07f1d076098e8aa9a71fe04d6c9bcfe"
     },
     {
       "displayName": "たちばなな",
@@ -238,12 +190,9 @@
       "name": "",
       "species": "",
       "personality": "",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 16,
-      "revision": "49e1933d0ab781aa0528eecf3c32e42b21a01038aa9d622fbe03ed977a703594"
+      "revision": "aacf67585010b8bf0749788bd061ce2fa7de06146945d1b4befc8ca1b471a10b"
     },
     {
       "displayName": "木陰さん",
@@ -252,12 +201,9 @@
       "name": "める",
       "species": "日本猫/三毛",
       "personality": "気まぐれ、ツンデレ、元気が有り余ってると大暴れします",
-      "introduction": "",
       "likes": "",
-      "wishes": "",
-      "message": "",
       "imageSlot": 17,
-      "revision": "709c49037dd1715652a8bfe8a7d64a50a497b26ebccd594b086a51bd918cb54f"
+      "revision": "cea7cf2901882b2d262cb6f1358060d2531c1988454e5ba599c7630c341acdef"
     }
   ],
   "staff": [
