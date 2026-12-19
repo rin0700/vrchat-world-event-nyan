@@ -3,24 +3,24 @@
     {
       "displayName": "子狐",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "ユラ",
       "species": "メインイーン/白",
       "personality": "爽やかと思わせて元気なお兄さん系/気まぐれ/距離感近め/少し面倒くさがり",
       "likes": "",
       "imageSlot": 0,
-      "revision": "3d874fab9c91a51b45333559c631a708a47e3268fdadcf04eae729e33a36b5fc"
+      "revision": "35f9c84e22c1c4558183e2c2e3822e7049f292f8bf29dea9eafc5320d055cf9c"
     },
     {
       "displayName": "ReF",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "ノア",
       "species": "ソマリ（白）",
       "personality": "小悪魔的メスお兄さん/包容力の塊/たまに自ら甘えに行く/寂しがり屋",
       "likes": "",
       "imageSlot": 1,
-      "revision": "13aa9fa545d4bc9d1d4e2388e9af40333d2e3b04045c79a7b6018c36208d28b8"
+      "revision": "4bae82542d8119359158fc5b53a7ba32fcdb76575db58f28d5d9ffc5986c96db"
     },
     {
       "displayName": "Uta0w0",
