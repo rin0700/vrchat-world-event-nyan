@@ -1,6 +1,18 @@
 {
   "casts": [
     {
+      "displayName": "木陰さん",
+      "staff": false,
+      "onDuty": true,
+      "name": "める",
+      "species": "日本猫/三毛",
+      "personality": "気まぐれ、ツンデレ、元気が有り余ってると大暴れします",
+      "likes": "",
+      "imageSlot": 17,
+      "revision": "10454b9872b79777cf7619509cc1280720a56f55aab5d2408c87d47c1a2ce5b2",
+      "isManager": true
+    },
+    {
       "displayName": "子狐",
       "staff": false,
       "onDuty": true,
@@ -9,7 +21,8 @@
       "personality": "爽やかと思わせて元気なお兄さん系/気まぐれ/距離感近め/少し面倒くさがり",
       "likes": "",
       "imageSlot": 0,
-      "revision": "35f9c84e22c1c4558183e2c2e3822e7049f292f8bf29dea9eafc5320d055cf9c"
+      "revision": "35f9c84e22c1c4558183e2c2e3822e7049f292f8bf29dea9eafc5320d055cf9c",
+      "isManager": false
     },
     {
       "displayName": "ReF",
@@ -20,7 +33,8 @@
       "personality": "小悪魔的メスお兄さん/包容力の塊/たまに自ら甘えに行く/寂しがり屋",
       "likes": "",
       "imageSlot": 1,
-      "revision": "4bae82542d8119359158fc5b53a7ba32fcdb76575db58f28d5d9ffc5986c96db"
+      "revision": "4bae82542d8119359158fc5b53a7ba32fcdb76575db58f28d5d9ffc5986c96db",
+      "isManager": false
     },
     {
       "displayName": "Uta0w0",
@@ -31,7 +45,8 @@
       "personality": "マイペースで気だるげ/気が向いたら自分から甘える/ごろごろするのが好き",
       "likes": "",
       "imageSlot": 2,
-      "revision": "a60dfab5b9e6ebb64f096a187d459a1a66027d25bb1a5e31bc15637da7fd08d4"
+      "revision": "a60dfab5b9e6ebb64f096a187d459a1a66027d25bb1a5e31bc15637da7fd08d4",
+      "isManager": false
     },
     {
       "displayName": "ao_0262",
@@ -42,7 +57,8 @@
       "personality": "自分が甘えたいと思った時は甘えるが乗り気じゃない時は甘えない/よく怒る",
       "likes": "",
       "imageSlot": 3,
-      "revision": "f5c078f3f14becce4377d14cb843a52dd1c7030faea5f50556aa081522ef1cd6"
+      "revision": "f5c078f3f14becce4377d14cb843a52dd1c7030faea5f50556aa081522ef1cd6",
+      "isManager": false
     },
     {
       "displayName": "はなちゃんだよ",
@@ -53,7 +69,8 @@
       "personality": "クールで人見知り",
       "likes": "",
       "imageSlot": 4,
-      "revision": "86c90009b5a6a110abfb2aff3c0fd072fbd038ea09301169a410416f493c6ab9"
+      "revision": "86c90009b5a6a110abfb2aff3c0fd072fbd038ea09301169a410416f493c6ab9",
+      "isManager": false
     },
     {
       "displayName": "HΛINE",
@@ -64,7 +81,8 @@
       "personality": "いたずら好きで自由気まま。稀に気が向くと甘えん坊になる。",
       "likes": "",
       "imageSlot": 5,
-      "revision": "6bfe8a13270e40deecbb930db6a56c6a6d037db9108c1a53eb101412d03cd46c"
+      "revision": "6bfe8a13270e40deecbb930db6a56c6a6d037db9108c1a53eb101412d03cd46c",
+      "isManager": false
     },
     {
       "displayName": "春風桜華",
@@ -75,7 +93,8 @@
       "personality": "",
       "likes": "",
       "imageSlot": 6,
-      "revision": "d8428cb0803ef3aebdf0b5bffb721a4992c5071485574b1676acfbeac83c400a"
+      "revision": "d8428cb0803ef3aebdf0b5bffb721a4992c5071485574b1676acfbeac83c400a",
+      "isManager": false
     },
     {
       "displayName": "AMA901",
@@ -86,7 +105,8 @@
       "personality": "マイペース/眠たげ/気まぐれ",
       "likes": "",
       "imageSlot": 7,
-      "revision": "f1e5ea5b5d05abc5047964acc52ba918a06306f3e554c87a8fec5b0536888d65"
+      "revision": "f1e5ea5b5d05abc5047964acc52ba918a06306f3e554c87a8fec5b0536888d65",
+      "isManager": false
     },
     {
       "displayName": "椿原悠里",
@@ -97,7 +117,8 @@
       "personality": "音に敏感、クールぶりつつ甘えん坊",
       "likes": "",
       "imageSlot": 8,
-      "revision": "7b1b2b2264334ee67834143abc42cef74d055ffa10001c7d33fc1f5a262b8fd0"
+      "revision": "7b1b2b2264334ee67834143abc42cef74d055ffa10001c7d33fc1f5a262b8fd0",
+      "isManager": false
     },
     {
       "displayName": "ʀɪɴ_",
@@ -109,6 +130,7 @@
       "likes": "なでなで",
       "imageSlot": 9,
       "revision": "32f69fc83420691f6601e60796162705f761af2f1b8e6fb5f5780ff80c4a82b5",
+      "isManager": false,
       "imageDxt1": {
         "format": "DXT1",
         "width": 1024,
@@ -126,7 +148,8 @@
       "personality": "甘えん坊で寂しがり屋、おしゃべり好き、人懐っこい",
       "likes": "",
       "imageSlot": 10,
-      "revision": "30ef104dde47b3a0136ffeeed5f75eb86be623f5fe8967968690cc1a30ceee8e"
+      "revision": "30ef104dde47b3a0136ffeeed5f75eb86be623f5fe8967968690cc1a30ceee8e",
+      "isManager": false
     },
     {
       "displayName": "setu〆",
@@ -137,7 +160,8 @@
       "personality": "のんびりだけど気分屋なマイペース、撫でられるのは嫌いじゃない寂しがり屋な面も",
       "likes": "",
       "imageSlot": 11,
-      "revision": "22a5ab205f3b37816ce078f420377cb907176da5e2ae3388b0daf69f0d342dc3"
+      "revision": "22a5ab205f3b37816ce078f420377cb907176da5e2ae3388b0daf69f0d342dc3",
+      "isManager": false
     },
     {
       "displayName": "kanagin",
@@ -148,7 +172,8 @@
       "personality": "のんびりマイペース、遊ぶことは好き",
       "likes": "",
       "imageSlot": 12,
-      "revision": "b63859fe738d340113ff7239c996e268ffdd2104d7d967c8c641ab8261f9f57c"
+      "revision": "b63859fe738d340113ff7239c996e268ffdd2104d7d967c8c641ab8261f9f57c",
+      "isManager": false
     },
     {
       "displayName": "opeeee",
@@ -159,7 +184,8 @@
       "personality": "好奇心旺盛で大食い、遊ぶのが大好き",
       "likes": "",
       "imageSlot": 13,
-      "revision": "bb7012e9e2ef29165a8de36a733ba810afea789d7e05cf1ac8d17dbef11ccabb"
+      "revision": "bb7012e9e2ef29165a8de36a733ba810afea789d7e05cf1ac8d17dbef11ccabb",
+      "isManager": false
     },
     {
       "displayName": "たちばなな",
@@ -170,18 +196,8 @@
       "personality": "",
       "likes": "",
       "imageSlot": 16,
-      "revision": "97e86ee4de8641c25bc301735c1b30a274dcd6a86f8c6813cbbaf1b2d03ed080"
-    },
-    {
-      "displayName": "木陰さん",
-      "staff": false,
-      "onDuty": true,
-      "name": "める",
-      "species": "日本猫/三毛",
-      "personality": "気まぐれ、ツンデレ、元気が有り余ってると大暴れします",
-      "likes": "",
-      "imageSlot": 17,
-      "revision": "10454b9872b79777cf7619509cc1280720a56f55aab5d2408c87d47c1a2ce5b2"
+      "revision": "97e86ee4de8641c25bc301735c1b30a274dcd6a86f8c6813cbbaf1b2d03ed080",
+      "isManager": false
     }
   ],
   "staff": [
@@ -189,5 +205,35 @@
     "とあち。＿SPL",
     "ことと。",
     "遊＿MiM"
+  ],
+  "staffProfiles": [
+    {
+      "displayName": "ひーくん",
+      "name": "ひーくん",
+      "role": "店員",
+      "isManager": false,
+      "imageSlot": 32
+    },
+    {
+      "displayName": "とあち。＿SPL",
+      "name": "とあち。＿SPL",
+      "role": "店員",
+      "isManager": false,
+      "imageSlot": 33
+    },
+    {
+      "displayName": "ことと。",
+      "name": "ことと。",
+      "role": "店員",
+      "isManager": false,
+      "imageSlot": 34
+    },
+    {
+      "displayName": "遊＿MiM",
+      "name": "遊＿MiM",
+      "role": "裏方",
+      "isManager": false,
+      "imageSlot": 35
+    }
   ]
 }
