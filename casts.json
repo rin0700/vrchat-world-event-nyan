@@ -120,24 +120,24 @@
     {
       "displayName": "御神楽 偲依",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "朔夜(さくや)",
       "species": "バーミーズ",
       "personality": "甘えん坊で寂しがり屋、おしゃべり好き、人懐っこい",
       "likes": "",
       "imageSlot": 10,
-      "revision": "c7ffdb282e37b12686bba0ed24574900c4266966008212be4db407f0b2e307d0"
+      "revision": "30ef104dde47b3a0136ffeeed5f75eb86be623f5fe8967968690cc1a30ceee8e"
     },
     {
       "displayName": "setu〆",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "すや",
       "species": "スコティッシュフォールド（たれ耳/白）",
       "personality": "のんびりだけど気分屋なマイペース、撫でられるのは嫌いじゃない寂しがり屋な面も",
       "likes": "",
       "imageSlot": 11,
-      "revision": "ea43b6433ebdb5eb66a4596aa91992d05a442af6a2462c24455cfee24169e68a"
+      "revision": "22a5ab205f3b37816ce078f420377cb907176da5e2ae3388b0daf69f0d342dc3"
     },
     {
       "displayName": "kanagin",
@@ -164,24 +164,24 @@
     {
       "displayName": "たちばなな",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "",
       "species": "",
       "personality": "",
       "likes": "",
       "imageSlot": 16,
-      "revision": "aacf67585010b8bf0749788bd061ce2fa7de06146945d1b4befc8ca1b471a10b"
+      "revision": "97e86ee4de8641c25bc301735c1b30a274dcd6a86f8c6813cbbaf1b2d03ed080"
     },
     {
       "displayName": "木陰さん",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "める",
       "species": "日本猫/三毛",
       "personality": "気まぐれ、ツンデレ、元気が有り余ってると大暴れします",
       "likes": "",
       "imageSlot": 17,
-      "revision": "cea7cf2901882b2d262cb6f1358060d2531c1988454e5ba599c7630c341acdef"
+      "revision": "10454b9872b79777cf7619509cc1280720a56f55aab5d2408c87d47c1a2ce5b2"
     }
   ],
   "staff": [
