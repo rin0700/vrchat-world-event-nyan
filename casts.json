@@ -198,8 +198,9 @@
       "species": "サイベリアン (白)",
       "personality": "おとなしい/賢い/何も考えていないようで実は考えすぎている",
       "likes": "なでなで/ひざまくら",
+      "gender": "オス",
       "imageSlot": 9,
-      "revision": "7f7e2252169dc3e105e6f591ed7deb03418cdd2b7c246df6863cded425273e31",
+      "revision": "a31d62d2cdb6aa4eb12edef8ea70afda58914195800a12dffe856e4fe62ed24a",
       "isManager": false,
       "imageDxt1": {
         "format": "DXT1",
