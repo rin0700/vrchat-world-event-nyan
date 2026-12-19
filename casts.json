@@ -58,24 +58,24 @@
     {
       "displayName": "HΛINE",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "アッシュ",
       "species": "マンチカン（ブルータビー）",
       "personality": "いたずら好きで自由気まま。稀に気が向くと甘えん坊になる。",
       "likes": "",
       "imageSlot": 5,
-      "revision": "eea69a8d295bc4f622f9a411a248c47eac06209e3a605c446ea77bbec2b4a3e4"
+      "revision": "6bfe8a13270e40deecbb930db6a56c6a6d037db9108c1a53eb101412d03cd46c"
     },
     {
       "displayName": "春風桜華",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "",
       "species": "",
       "personality": "",
       "likes": "",
       "imageSlot": 6,
-      "revision": "9a016b58a135b80788205d4d0714e41a6e8a8dc2c74f5823eecca28ca0410b04"
+      "revision": "d8428cb0803ef3aebdf0b5bffb721a4992c5071485574b1676acfbeac83c400a"
     },
     {
       "displayName": "AMA901",
@@ -142,24 +142,24 @@
     {
       "displayName": "kanagin",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "ルカ",
       "species": "ブリティッシュショートヘア(ブルー)",
       "personality": "のんびりマイペース、遊ぶことは好き",
       "likes": "",
       "imageSlot": 12,
-      "revision": "358ddfda20b0784ec5ad9012cdbfe4bfb8c64a1eadeb1cfa8d5c7da0d2a54538"
+      "revision": "b63859fe738d340113ff7239c996e268ffdd2104d7d967c8c641ab8261f9f57c"
     },
     {
       "displayName": "opeeee",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "オレオ",
       "species": "ボンベイ(黒)",
       "personality": "好奇心旺盛で大食い、遊ぶのが大好き",
       "likes": "",
       "imageSlot": 13,
-      "revision": "8917021b6bd57e89b03d4809cdfdce816064299314517674e0e9417b77c98bda"
+      "revision": "bb7012e9e2ef29165a8de36a733ba810afea789d7e05cf1ac8d17dbef11ccabb"
     },
     {
       "displayName": "たちばなな",
