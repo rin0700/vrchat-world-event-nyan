@@ -25,35 +25,35 @@
     {
       "displayName": "Uta0w0",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "ノエル",
       "species": "ノルウェージャンフォレスト(クリーム)",
       "personality": "マイペースで気だるげ/気が向いたら自分から甘える/ごろごろするのが好き",
       "likes": "",
       "imageSlot": 2,
-      "revision": "af26ce72971934758d0c5007de080232ceeaca417566b8554b1944dbdf83ee47"
+      "revision": "a60dfab5b9e6ebb64f096a187d459a1a66027d25bb1a5e31bc15637da7fd08d4"
     },
     {
       "displayName": "ao_0262",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "虎哲（こてつ）",
       "species": "スコティッシュ（立ち耳/茶トラ）",
       "personality": "自分が甘えたいと思った時は甘えるが乗り気じゃない時は甘えない/よく怒る",
       "likes": "",
       "imageSlot": 3,
-      "revision": "48aea92777997bfaaf3a0fc454abea60a2c440ead2bf5e3ddbf06732172a8625"
+      "revision": "f5c078f3f14becce4377d14cb843a52dd1c7030faea5f50556aa081522ef1cd6"
     },
     {
       "displayName": "はなちゃんだよ",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "ハナ",
       "species": "ロシアンブルー",
       "personality": "クールで人見知り",
       "likes": "",
       "imageSlot": 4,
-      "revision": "5114665c66b14770362a480f9de2e4e882e65cb0a74484e263fd0814b5aec51a"
+      "revision": "86c90009b5a6a110abfb2aff3c0fd072fbd038ea09301169a410416f493c6ab9"
     },
     {
       "displayName": "HΛINE",
@@ -80,24 +80,24 @@
     {
       "displayName": "AMA901",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "ロック",
       "species": "シャム(ライラックポイント)",
       "personality": "マイペース/眠たげ/気まぐれ",
       "likes": "",
       "imageSlot": 7,
-      "revision": "333b03819580d9b721668adf9ec4eed42387d4ee9894a309829e417ad2afb430"
+      "revision": "f1e5ea5b5d05abc5047964acc52ba918a06306f3e554c87a8fec5b0536888d65"
     },
     {
       "displayName": "椿原悠里",
       "staff": false,
-      "onDuty": false,
+      "onDuty": true,
       "name": "牡丹",
       "species": "トーティ(錆び柄)/ラガマフィン",
       "personality": "音に敏感、クールぶりつつ甘えん坊",
       "likes": "",
       "imageSlot": 8,
-      "revision": "1fdc9ee6c3af00421a78e3636d13719187e7cf719736052daf4e44b032916b8d"
+      "revision": "7b1b2b2264334ee67834143abc42cef74d055ffa10001c7d33fc1f5a262b8fd0"
     },
     {
       "displayName": "ʀɪɴ_",
