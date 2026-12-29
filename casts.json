@@ -197,10 +197,10 @@
       "name": "すい",
       "species": "サイベリアン (白)",
       "personality": "おとなしい/賢い/何も考えていないようで実は考えすぎている",
-      "likes": "こんにちは",
+      "likes": "なでなで",
       "gender": "オス",
       "imageSlot": 9,
-      "revision": "3c65ffe7f5429b85189fbeaa805f3b00a70c4fb6c955b5386f8979d96f697797",
+      "revision": "17cf57c3ae8b83227cbf40365f107a3bd40880ad63cdbb7fdaa29eadea8c9d30",
       "isManager": false,
       "imageDxt1": {
         "format": "DXT1",
