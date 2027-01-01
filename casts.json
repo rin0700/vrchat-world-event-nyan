@@ -123,8 +123,9 @@
       "species": "マンチカン（ブルータビー）",
       "personality": "いたずら好きで自由気まま。稀に気が向くと甘えん坊になる。",
       "likes": "",
+      "gender": "オス",
       "imageSlot": 5,
-      "revision": "6bfe8a13270e40deecbb930db6a56c6a6d037db9108c1a53eb101412d03cd46c",
+      "revision": "c21c5573188b277395da4d3f2b30b722fe9803a552ccbf4a8e7fe52857085069",
       "isManager": false,
       "imageDxt1": {
         "format": "DXT1",
