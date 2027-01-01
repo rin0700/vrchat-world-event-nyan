@@ -21,7 +21,7 @@
       }
     },
     {
-      "displayName": "子狐",
+      "displayName": "Ko_",
       "staff": false,
       "onDuty": true,
       "name": "ユラ",
@@ -29,7 +29,7 @@
       "personality": "爽やかと思わせて元気なお兄さん系/気まぐれ/距離感近め/少し面倒くさがり",
       "likes": "",
       "imageSlot": 0,
-      "revision": "35f9c84e22c1c4558183e2c2e3822e7049f292f8bf29dea9eafc5320d055cf9c",
+      "revision": "d74c4be2ad15f8edf9f683a078306f10fd99905cfbc34af7fae86a3cddf99702",
       "isManager": false,
       "imageDxt1": {
         "format": "DXT1",
