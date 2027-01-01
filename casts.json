@@ -160,10 +160,10 @@
       "name": "ロック",
       "species": "シャム(ライラックポイント)",
       "personality": "眠そうで気まぐれ、マイペース、一途で寂しがり、少し意地っ張り",
-      "likes": "",
+      "likes": "きれいなもの",
       "gender": "オス",
       "imageSlot": 7,
-      "revision": "d05661b29f43213aa1935760bc725a61149b75f37a0e243fce8b1a93cbbd733f",
+      "revision": "a732dfea99ccfda034529d723b6d5067270dd43290c8d558c0e2e2b959f7afef",
       "isManager": false,
       "imageDxt1": {
         "format": "DXT1",
