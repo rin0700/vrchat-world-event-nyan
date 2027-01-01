@@ -161,8 +161,9 @@
       "species": "シャム(ライラックポイント)",
       "personality": "眠そうで気まぐれ、マイペース、一途で寂しがり、少し意地っ張り",
       "likes": "",
+      "gender": "オス",
       "imageSlot": 7,
-      "revision": "c397fbf995e911300e352e5a10a7c3a27214619fec6e00d5b59558c865702dfd",
+      "revision": "d05661b29f43213aa1935760bc725a61149b75f37a0e243fce8b1a93cbbd733f",
       "isManager": false,
       "imageDxt1": {
         "format": "DXT1",
